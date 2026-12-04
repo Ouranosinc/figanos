@@ -28,8 +28,7 @@ import xarray as xr
 import yaml
 from matplotlib.lines import Line2D
 from skimage.transform import resize
-from xclim.core.options import METADATA_LOCALES
-from xclim.core.options import OPTIONS as XC_OPTIONS
+from xclim.core.options import METADATA_LOCALES, get_options
 
 from .._logo import Logos
 
@@ -70,7 +69,7 @@ def get_localized_term(term, locale=None):
     str
         Translated term.
     """
-    locale = locale or (XC_OPTIONS[METADATA_LOCALES] or ["en"])[0]
+    locale = (get_options()[METADATA_LOCALES] or ["en"])[0]
     if locale == "en":
         return term
 
@@ -215,7 +214,7 @@ def get_attributes(
     str
         Xarray attribute value as string or empty string if not found
     """
-    locale = locale or (XC_OPTIONS[METADATA_LOCALES] or ["en"])[0]
+    locale = (get_options()[METADATA_LOCALES] or ["en"])[0]
     if locale != "en":
         names = [f"{string}_{locale}", string]
     else:
