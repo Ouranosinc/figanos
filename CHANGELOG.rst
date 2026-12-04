@@ -2,19 +2,19 @@
 Changelog
 =========
 
-..
-    `Unreleased <https://github.com/Ouranosinc/figanos>`_ (latest)
-    --------------------------------------------------------------
 
-    Contributors:
+`Unreleased <https://github.com/Ouranosinc/figanos>`_ (latest)
+--------------------------------------------------------------
 
-    Changes
-    ^^^^^^^
-    * No change.
+Contributors: Juliette Lavoie (:user:`juliettelavoie`)
 
-    Fixes
-    ^^^^^
-    * No change.
+Changes
+^^^^^^^
+* No change.
+
+Fixes
+^^^^^
+* * Use xclim's new ``get_options`` to read metadata locales. ( :pull:`441`).
 
 .. _changes_0.8.0:
 
